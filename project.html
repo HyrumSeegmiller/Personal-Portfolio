@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="An in-progress Chromebook extension project by Hyrum Seegmiller, designed to help students stay focused during class.">
+    <title>Classroom Focus | Hyrum Seegmiller</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="detail-page project-page">
+    <div class="detail-shell">
+        <header class="detail-header">
+            <a class="brand" href="index.html" aria-label="Hyrum Seegmiller, home"><span class="brand-mark">HS</span><span>Hyrum Seegmiller</span></a>
+            <nav class="detail-nav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="project.html" aria-current="page">Project</a>
+                <a href="music.html">Music</a>
+                <a href="mtg-club.html">MTG</a>
+            </nav>
+        </header>
+        <main>
+            <section class="case-study-hero" aria-labelledby="project-title">
+                <div class="case-study-hero-copy">
+                    <p class="eyebrow">Student project · Chromebook extension</p>
+                    <h1 class="case-study-title" id="project-title">Classroom Focus</h1>
+                    <p class="case-study-intro">A Chromebook extension that explains blocked game activity to students and gives teachers a way to review access.</p>
+                    <div class="case-study-meta">
+                        <span class="status-pill"><span></span>In progress</span>
+                        <span class="case-study-techline">JavaScript · Chrome extension APIs</span>
+                    </div>
+                </div>
+                <figure class="case-study-preview" id="student-preview">
+                    <img
+                        src="project-blocked-page.png"
+                        alt="Student-facing blocked page explaining game activity and offering a teacher review request."
+                        width="600"
+                        height="650"
+                        decoding="async">
+                    <figcaption>Student experience · blocked-page screen</figcaption>
+                </figure>
+            </section>
+
+            <section class="case-study-overview" aria-labelledby="project-overview-title">
+                <div class="case-study-overview-heading">
+                    <p class="detail-label">Why I built it</p>
+                    <h2 id="project-overview-title">Make the next step clear for students and teachers.</h2>
+                </div>
+                <div class="case-study-overview-copy">
+                    <p>Games can pull attention away from class. When a page is blocked, students should understand why and know what to do next.</p>
+                    <p>Classroom Focus explains the interruption, lets a student ask for a review, and gives a teacher a way to allow or deny access for that student for the day.</p>
+                </div>
+            </section>
+
+            <section class="case-study-flow" aria-labelledby="project-flow-title">
+                <header class="case-study-flow-heading">
+                    <p class="eyebrow">How it works</p>
+                    <h2 id="project-flow-title">Three steps from detection to review.</h2>
+                </header>
+                <div class="case-study-steps">
+                    <article class="case-study-step case-study-step--development" aria-labelledby="project-step-detect">
+                        <div class="case-study-step-copy">
+                            <p class="detail-label">01 · Detection</p>
+                            <h3 id="project-step-detect">Identify game activity.</h3>
+                            <p>For each page, the extension looks for a game canvas and checks keyboard input for signs that the page is running a game.</p>
+                        </div>
+                        <aside class="case-study-step-status" aria-label="Detection status">
+                            <p class="detail-label">Current status</p>
+                            <p>In development</p>
+                        </aside>
+                    </article>
+                    <article class="case-study-step" aria-labelledby="project-step-student">
+                        <div class="case-study-step-copy">
+                            <p class="detail-label">02 · Student experience</p>
+                            <h3 id="project-step-student">Explain the interruption.</h3>
+                            <p>When game activity is detected, the student sees why the page was blocked and can ask their teacher to review access.</p>
+                        </div>
+                        <figure class="case-study-step-media">
+                            <img
+                                src="project-blocked-page.png"
+                                alt="Blocked-page screen explaining game activity and offering a teacher review request."
+                                width="600"
+                                height="650"
+                                loading="lazy"
+                                decoding="async">
+                        </figure>
+                    </article>
+                    <article class="case-study-step" aria-labelledby="project-step-teacher">
+                        <div class="case-study-step-copy">
+                            <p class="detail-label">03 · Teacher review</p>
+                            <h3 id="project-step-teacher">Review the request.</h3>
+                            <p>The teacher can allow the page for that student for the day or deny access. Personal account details are redacted in this screenshot.</p>
+                        </div>
+                        <figure class="case-study-step-media">
+                            <img
+                                src="project-teacher-dashboard-redacted.png"
+                                alt="Redacted teacher dashboard showing the allow-page form and review requests."
+                                width="600"
+                                height="650"
+                                loading="lazy"
+                                decoding="async">
+                        </figure>
+                    </article>
+                </div>
+            </section>
+
+            <section class="case-study-details" aria-label="Project details">
+                <article>
+                    <p class="detail-label">Built with</p>
+                    <div class="tech-list" aria-label="Technologies">
+                        <span>JavaScript</span>
+                        <span>Chrome extension APIs</span>
+                    </div>
+                </article>
+                <article>
+                    <p class="detail-label">Next</p>
+                    <p>Refine detection and test the student and teacher flows in a school setting.</p>
+                    <a class="case-study-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hyrumseegmiller%40gmail.com&amp;su=Classroom%20Focus%20inquiry" target="_blank" rel="noreferrer">hyrumseegmiller@gmail.com <span aria-hidden="true">↗</span></a>
+                </article>
+            </section>
+
+            <a class="detail-return" href="index.html">
+                <span>Return to</span>
+                <strong>Home <b aria-hidden="true">↗</b></strong>
+            </a>
+        </main>
+    </div>
+</body>
+</html>

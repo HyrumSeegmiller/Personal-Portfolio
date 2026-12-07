@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="The personal portfolio of Hyrum Seegmiller — student developer, musician, and Magic: The Gathering player.">
+    <title>Hyrum Seegmiller | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Hyrum Seegmiller, home"><span class="brand-mark">HS</span><span>Hyrum Seegmiller</span></a>
+            <nav class="site-nav" aria-label="Primary navigation"><a href="project.html">Project</a><a href="music.html">Music</a><a href="mtg-club.html">MTG</a><a href="#about">About</a><a href="#contact">Email</a></nav>
+        </header>
+        <main>
+            <section class="hero" aria-labelledby="welcome-title">
+                <div class="hero-copy">
+                    <p class="eyebrow">Hyrum Seegmiller · student developer</p>
+                    <h1 id="welcome-title">Curious by nature.<br><em>Always building.</em></h1>
+                    <p class="hero-intro">I'm a high school student learning web development by building real projects, including Classroom Focus. Away from the screen, I play trumpet, sing in choir, and build Commander decks.</p>
+                    <div class="hero-actions"><a class="primary-link" href="project.html">Explore Classroom Focus</a><a class="text-link" href="#interests">Music &amp; MTG <span aria-hidden="true">→</span></a></div>
+                </div>
+                <figure class="hero-portrait">
+                    <img src="Hero_picture.JPG" alt="Hyrum Seegmiller" width="900" height="1100">
+                </figure>
+            </section>
+            <section class="project-section" id="project" aria-labelledby="project-title">
+                <a class="project-teaser" href="project.html" aria-labelledby="project-title">
+                    <div class="teaser-art">
+                        <img src="project-blocked-page.png" alt="Classroom Focus blocked-page screen with an explanation and a teacher review request." width="600" height="650" loading="lazy" decoding="async">
+                    </div>
+                    <div class="teaser-copy">
+                        <div class="teaser-heading">
+                            <div>
+                                <p class="eyebrow">Featured project</p>
+                                <h2 id="project-title">Classroom Focus</h2>
+                            </div>
+                            <span class="status-pill"><span></span>In progress</span>
+                        </div>
+                        <p>A Chromebook extension in progress that detects game activity, explains a block to the student, and gives teachers a way to review access.</p>
+                        <p class="teaser-meta">JavaScript <span aria-hidden="true">·</span> Chrome extension APIs</p>
+                        <span class="teaser-link">See how it works <b aria-hidden="true">↗</b></span>
+                    </div>
+                </a>
+            </section>
+            <section class="about-section" id="about" aria-labelledby="about-title">
+                <div class="section-heading"><h2 id="about-title">About me</h2></div>
+                <div class="about-layout">
+                    <p class="about-lead">I like understanding how things work, then making a better version.</p>
+                    <div class="about-copy">
+                        <p>I'm building a foundation in web development through hands-on projects, while strengthening my problem-solving skills through advanced mathematics and music.</p>
+                        <p>Marching band has taught me discipline and teamwork; AP music theory and concert band deepen how I think about structure. I bring that same curiosity to code.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="interest-section" id="interests" aria-labelledby="interests-title">
+                <div class="section-heading"><h2 id="interests-title">Things I make time for</h2></div>
+                <div class="card-grid">
+                    <a href="music.html" class="interest-card music-card"><img src="Marching_Band.jpg" alt="Hyrum in his marching band uniform holding a trumpet during a parade." width="504" height="714" loading="lazy" decoding="async"><div class="card-overlay"><p>Trumpet &amp; theory</p><h3>Music</h3><span class="card-arrow" aria-hidden="true">↗</span></div></a>
+                    <a href="mtg-club.html" class="interest-card mtg-card" aria-label="Magic: The Gathering, Commander and deckbuilding">
+                        <span class="mtg-home-cards" aria-hidden="true"><img src="Inspirit, Flagship Vessel.jpg" alt=""><img src="Jace, Multiverse Architect.jpg" alt=""></span>
+                        <div class="card-overlay"><p>Commander &amp; deckbuilding</p><h3>Magic: The Gathering</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+                    </a>
+                </div>
+            </section>
+            <section class="contact-section" id="contact" aria-labelledby="contact-title">
+                    <p class="eyebrow">Keep in touch</p>
+                <div class="contact-heading">
+                    <h2 id="contact-title">Let's build<br><em>something useful.</em></h2>
+                    <div class="contact-links">
+                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hyrumseegmiller%40gmail.com&amp;su=Portfolio%20inquiry" target="_blank" rel="noreferrer">hyrumseegmiller@gmail.com <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <p class="contact-note">Have a question or want to talk about a project? Send me an email.</p>
+            </section>
+        </main>
+        <footer class="site-footer"><p>Hyrum Seegmiller</p><p>Personal portfolio</p></footer>
+    </div>
+</body>
+</html>

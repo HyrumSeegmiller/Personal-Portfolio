@@ -1,4 +1,59 @@
 (() => {
+    const imageLinks = Array.from(document.querySelectorAll('a[href]')).filter((link) => link.querySelector('img'));
+    if (!imageLinks.length) return;
+
+    const overlay = document.createElement('div');
+    overlay.className = 'image-lightbox';
+    overlay.hidden = true;
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+
+    const panel = document.createElement('div');
+    panel.className = 'image-lightbox-panel';
+
+    const closeButton = document.createElement('button');
+    closeButton.className = 'image-lightbox-close';
+    closeButton.type = 'button';
+    closeButton.textContent = 'Close';
+
+    const enlargedImage = document.createElement('img');
+    enlargedImage.className = 'image-lightbox-image';
+
+    panel.append(closeButton, enlargedImage);
+    overlay.appendChild(panel);
+    document.body.appendChild(overlay);
+
+    let previousFocus = null;
+    const closeLightbox = () => {
+        overlay.hidden = true;
+        document.body.classList.remove('lightbox-open');
+        enlargedImage.removeAttribute('src');
+        if (previousFocus) previousFocus.focus();
+    };
+
+    closeButton.addEventListener('click', closeLightbox);
+    overlay.addEventListener('click', (event) => {
+        if (event.target === overlay) closeLightbox();
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !overlay.hidden) closeLightbox();
+    });
+
+    imageLinks.forEach((link) => {
+        link.addEventListener('click', (event) => {
+            event.preventDefault();
+            const image = link.querySelector('img');
+            previousFocus = link;
+            enlargedImage.src = link.href;
+            enlargedImage.alt = image.alt;
+            overlay.hidden = false;
+            document.body.classList.add('lightbox-open');
+            closeButton.focus();
+        });
+    });
+})();
+
+(() => {
     const flow = document.querySelector('.project-flow');
     const stepper = document.querySelector('.project-stepper');
     const links = flow ? Array.from(flow.querySelectorAll('.project-step-link')) : [];
